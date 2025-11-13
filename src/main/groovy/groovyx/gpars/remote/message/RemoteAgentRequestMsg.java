@@ -17,7 +17,6 @@
 package groovyx.gpars.remote.message;
 
 import groovyx.gpars.agent.Agent;
-import groovyx.gpars.agent.remote.RemoteAgents;
 import groovyx.gpars.remote.RemoteConnection;
 import groovyx.gpars.serial.SerialMsg;
 

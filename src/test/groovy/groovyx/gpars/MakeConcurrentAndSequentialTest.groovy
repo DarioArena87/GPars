@@ -17,6 +17,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import static groovyx.gpars.GParsPool.withPool
 
 /**

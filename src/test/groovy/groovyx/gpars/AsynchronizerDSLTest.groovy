@@ -16,6 +16,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.Executors
 import java.util.concurrent.ThreadFactory
 import static groovyx.gpars.GParsExecutorsPool.withExistingPool

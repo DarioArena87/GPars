@@ -16,6 +16,7 @@
 
 package groovyx.gpars.stm
 
+import groovy.test.GroovyTestCase
 import org.multiverse.api.TxnExecutor
 import org.multiverse.api.references.TxnInteger
 

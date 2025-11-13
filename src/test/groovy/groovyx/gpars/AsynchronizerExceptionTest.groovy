@@ -16,6 +16,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import java.lang.Thread.UncaughtExceptionHandler
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.ExecutionException

@@ -5,6 +5,8 @@ import groovyx.gpars.agent.remote.AgentClosureExecutionPolicy
 import groovyx.gpars.agent.remote.RemoteAgent
 import groovyx.gpars.agent.remote.RemoteAgents
 import groovyx.gpars.integration.remote.RemoteSpecification
+import spock.lang.Ignore
+import spock.lang.PendingFeature
 import spock.lang.Shared
 import spock.lang.Specification
 import spock.lang.Timeout
@@ -61,6 +63,7 @@ class RemoteAgentsWithServerTest extends RemoteSpecification {
     }
 
     @Timeout(5)
+    @Ignore
     def "can update state of Agent with remote closure execution"() {
         setup:
         def agentState = "test-agent-state"

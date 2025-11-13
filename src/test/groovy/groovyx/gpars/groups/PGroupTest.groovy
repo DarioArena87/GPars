@@ -16,6 +16,7 @@
 
 package groovyx.gpars.groups
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.actor.Actors
 import groovyx.gpars.actor.BlockingActor
 import groovyx.gpars.dataflow.DataflowVariable

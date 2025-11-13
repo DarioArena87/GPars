@@ -16,6 +16,7 @@
 
 package groovyx.gpars.activeobject
 
+import groovy.test.GroovyTestCase
 import org.codehaus.groovy.control.MultipleCompilationErrorsException
 
 public class InheritedPropertiesTest extends GroovyTestCase {

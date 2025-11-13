@@ -17,13 +17,11 @@
 package groovyx.gpars.remote.netty.discovery;
 
 import groovyx.gpars.dataflow.DataflowVariable;
-import groovyx.gpars.dataflow.Promise;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.SimpleChannelInboundHandler;
 
 import java.net.InetSocketAddress;
 import java.util.Map;
-import java.util.concurrent.ConcurrentMap;
 
 public class DiscoveryClientHandler extends SimpleChannelInboundHandler<DiscoveryResponse> {
     private Map<String, DataflowVariable<InetSocketAddress>> registeredPromises;

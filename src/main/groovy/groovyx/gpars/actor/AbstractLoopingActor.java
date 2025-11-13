@@ -252,7 +252,7 @@ public abstract class AbstractLoopingActor extends Actor {
      * Retrieves the sender actor of the currently processed message.
      *
      * @return The sender of the currently processed message or null, if the message was not sent by an actor
-     * @throws groovyx.gpars.actor.impl.ActorReplyException If some of the replies failed to be sent.
+     * @throws ActorReplyException If some of the replies failed to be sent.
      */
     public final MessageStream getSender() {
         return currentSender;
@@ -263,7 +263,7 @@ public abstract class AbstractLoopingActor extends Actor {
      * have not been sent by an actor. For such cases use replyIfExists().
      *
      * @param message reply message
-     * @throws groovyx.gpars.actor.impl.ActorReplyException If some of the replies failed to be sent.
+     * @throws ActorReplyException If some of the replies failed to be sent.
      */
     public final void reply(final Object message) {
         if (currentSender == null) {

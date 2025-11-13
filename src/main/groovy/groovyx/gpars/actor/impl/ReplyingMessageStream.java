@@ -46,7 +46,7 @@ public abstract class ReplyingMessageStream extends Actor {
      * have not been sent by an actor. For such cases use replyIfExists().
      *
      * @param message reply message
-     * @throws groovyx.gpars.actor.impl.ActorReplyException
+     * @throws ActorReplyException
      *          If some of the replies failed to be sent.
      */
     protected final void reply(final Object message) {

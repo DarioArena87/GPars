@@ -16,6 +16,7 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.actor.Actors
 import groovyx.gpars.actor.impl.MessageStream
 import groovyx.gpars.actor.impl.MessageStream.ResultWaiter

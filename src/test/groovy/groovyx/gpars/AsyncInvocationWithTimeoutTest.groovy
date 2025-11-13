@@ -16,6 +16,7 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
 import groovy.time.Duration
 import groovyx.gpars.dataflow.DataflowVariable
 import java.util.concurrent.CancellationException

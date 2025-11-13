@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.group.NonDaemonPGroup
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.TimeoutException

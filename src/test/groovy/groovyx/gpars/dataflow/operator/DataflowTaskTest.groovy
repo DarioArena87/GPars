@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow.operator
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowVariable
 import static groovyx.gpars.dataflow.Dataflow.task
 

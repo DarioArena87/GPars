@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.group.DefaultPGroup
 
 import java.util.concurrent.Callable

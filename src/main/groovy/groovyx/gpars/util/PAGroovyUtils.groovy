@@ -1,3 +1,4 @@
+package groovyx.gpars.util
 // GPars - Groovy Parallel Systems
 //
 // Copyright © 2008–2011, 2014  The original author or authors

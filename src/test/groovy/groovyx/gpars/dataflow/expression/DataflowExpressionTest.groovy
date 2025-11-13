@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow.expression
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.GParsPool
 import groovyx.gpars.dataflow.Dataflow
 import groovyx.gpars.dataflow.DataflowVariable

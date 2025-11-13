@@ -16,6 +16,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import java.lang.Thread.UncaughtExceptionHandler
 import java.util.concurrent.ForkJoinPool
 import static groovyx.gpars.GParsPool.withExistingPool

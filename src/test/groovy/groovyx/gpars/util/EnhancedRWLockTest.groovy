@@ -16,6 +16,8 @@
 
 package groovyx.gpars.util
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.locks.ReentrantReadWriteLock
 import java.util.concurrent.TimeUnit
 import groovyx.gpars.dataflow.DataflowVariable

@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.operator.PoisonPill
 import static groovyx.gpars.dataflow.Dataflow.operator
 

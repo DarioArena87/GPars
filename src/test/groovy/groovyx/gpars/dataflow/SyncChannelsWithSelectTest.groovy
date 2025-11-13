@@ -16,6 +16,8 @@
 
 package groovyx.gpars.dataflow
 
+import groovy.test.GroovyTestCase
+
 import static groovyx.gpars.dataflow.Dataflow.select
 
 class SyncChannelsWithSelectTest extends GroovyTestCase {

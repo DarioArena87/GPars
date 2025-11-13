@@ -78,7 +78,7 @@ public final class Dataflows extends GroovyObjectSupport {
      * @throws IllegalArgumentException if the initial capacity is
      *                                  negative or the load factor or concurrencyLevel are
      *                                  non-positive.
-     * @see java.util.concurrent.ConcurrentHashMap
+     * @see ConcurrentHashMap
      */
     public Dataflows(final int initialCapacity, final float loadFactor, final int concurrencyLevel) {
         variables = new ConcurrentHashMap<Object, DataflowVariable<Object>>(initialCapacity, loadFactor, concurrencyLevel);
@@ -87,7 +87,7 @@ public final class Dataflows extends GroovyObjectSupport {
     /**
      * Constructor with default values for building the underlying ConcurrentHashMap
      *
-     * @see java.util.concurrent.ConcurrentHashMap
+     * @see ConcurrentHashMap
      */
     public Dataflows() {
         variables = new ConcurrentHashMap<Object, DataflowVariable<Object>>(DEFAULT_INITIAL_CAPACITY, DEFAULT_LOAD_FACTOR, DEFAULT_CONCURRENCY_LEVEL);

@@ -16,6 +16,7 @@
 
 package groovyx.gpars.agent
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowVariable
 
 /**

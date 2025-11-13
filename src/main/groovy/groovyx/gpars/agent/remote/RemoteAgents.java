@@ -21,11 +21,9 @@ import groovyx.gpars.dataflow.DataflowVariable;
 import groovyx.gpars.dataflow.Promise;
 import groovyx.gpars.remote.LocalHost;
 import groovyx.gpars.remote.message.RemoteAgentRequestMsg;
-import groovyx.gpars.remote.netty.NettyTransportProvider;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.Future;
 
 /**
  * Remoting context for Agents. Manages serialization, publishing and retrieval.
@@ -50,7 +48,7 @@ public final class RemoteAgents extends LocalHost {
     }
 
     /**
-     * Publishes {@link groovyx.gpars.agent.Agent} under given name.
+     * Publishes {@link Agent} under given name.
      * It overrides previously published Agent if the same name is given.
      * @param agent the Agent to be published
      * @param name the name under which Agent is published
@@ -60,11 +58,11 @@ public final class RemoteAgents extends LocalHost {
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.agent.Agent} published under specified name on remote host.
+     * Retrieves {@link Agent} published under specified name on remote host.
      * @param host the address of remote host
      * @param port the port of remote host
      * @param name the name under which Agent was published
-     * @return promise of {@link groovyx.gpars.agent.remote.RemoteAgent}
+     * @return promise of {@link RemoteAgent}
      */
     public Promise<RemoteAgent> get(String host, int port, String name) {
         return getPromise(remoteAgents, name, host, port, new RemoteAgentRequestMsg(this.getId(), name));

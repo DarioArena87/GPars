@@ -16,6 +16,7 @@
 
 package groovyx.gpars.groups
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.group.PGroup
 import groovyx.gpars.group.PGroupBuilder
 import groovyx.gpars.scheduler.DefaultPool

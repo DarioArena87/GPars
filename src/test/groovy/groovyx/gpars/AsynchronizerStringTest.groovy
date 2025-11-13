@@ -16,6 +16,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.ExecutorService
 
 /**

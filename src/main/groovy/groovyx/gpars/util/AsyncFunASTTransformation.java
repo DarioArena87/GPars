@@ -43,13 +43,13 @@ import java.util.Collection;
 import static groovyx.gpars.util.ASTUtils.addError;
 
 /**
- * This transformation turns field initialExpressions into method calls to {@link groovyx.gpars.GParsPoolUtil#asyncFun(groovy.lang.Closure, boolean)}.
+ * This transformation turns field initialExpressions into method calls to {@link GParsPoolUtil#asyncFun(groovy.lang.Closure, boolean)}.
  *
  * @author Vladimir Orany
  * @author Hamlet D'Arcy
  * @author Dinko Srkoč
  * @author Paul King
- * @see groovyx.gpars.GParsPoolUtil
+ * @see GParsPoolUtil
  */
 @GroovyASTTransformation(phase = CompilePhase.SEMANTIC_ANALYSIS)
 public class AsyncFunASTTransformation implements ASTTransformation {

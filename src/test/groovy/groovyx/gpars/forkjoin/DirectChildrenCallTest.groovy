@@ -16,6 +16,8 @@
 
 package groovyx.gpars.forkjoin
 
+import groovy.test.GroovyTestCase
+
 import static groovyx.gpars.GParsPool.runForkJoin
 import static groovyx.gpars.GParsPool.withPool
 

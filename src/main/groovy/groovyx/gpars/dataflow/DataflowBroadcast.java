@@ -20,7 +20,6 @@ import groovyx.gpars.dataflow.remote.RemoteDataflowBroadcast;
 import groovyx.gpars.dataflow.stream.DataflowStream;
 import groovyx.gpars.dataflow.stream.DataflowStreamReadAdapter;
 import groovyx.gpars.dataflow.stream.DataflowStreamWriteAdapter;
-import groovyx.gpars.serial.RemoteSerialized;
 
 /**
  * Offers a deterministic one-to-many and many-to-many messaging alternative to DataflowQueue.

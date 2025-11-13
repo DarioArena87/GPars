@@ -20,7 +20,6 @@ import groovyx.gpars.actor.Actor;
 import groovyx.gpars.actor.impl.MessageStream;
 import groovyx.gpars.dataflow.DataflowVariable;
 import groovyx.gpars.dataflow.Promise;
-import groovyx.gpars.remote.BroadcastDiscovery;
 import groovyx.gpars.remote.RemotingContextWithUrls;
 import groovyx.gpars.remote.LocalHost;
 import groovyx.gpars.remote.message.RemoteActorRequestMsg;
@@ -62,7 +61,7 @@ public final class RemoteActors extends LocalHost implements RemotingContextWith
     }
 
     /**
-     * Publishes {@link groovyx.gpars.actor.Actor} under given name.
+     * Publishes {@link Actor} under given name.
      * It overrides previously published Actor if the same name is given.
      * @param actor the Actor to be published
      * @param name the name under which Actor is published
@@ -75,20 +74,20 @@ public final class RemoteActors extends LocalHost implements RemotingContextWith
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.actor.Actor} published under specified name on remote host.
+     * Retrieves {@link Actor} published under specified name on remote host.
      * @param host the address of remote host
      * @param port the port of remote host
      * @param name the name under which Actor was published
-     * @return promise of {@link groovyx.gpars.actor.remote.RemoteActor}
+     * @return promise of {@link RemoteActor}
      */
     public Promise<Actor> get(String host, int port, String name) {
         return getPromise(remoteActors, name, host, port, new RemoteActorRequestMsg(this.getId(), name));
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.actor.Actor} published under specified url
+     * Retrieves {@link Actor} published under specified url
      * @param actorUrl the actor url
-     * @return promise of {@link groovyx.gpars.actor.remote.RemoteActor}
+     * @return promise of {@link RemoteActor}
      */
     public Promise<Actor> get(String actorUrl) {
         return get(actorUrl, DiscoveryServer.DEFAULT_BROADCAST_PORT);
@@ -118,7 +117,7 @@ public final class RemoteActors extends LocalHost implements RemotingContextWith
     }
 
     /**
-     * Checks if {@link groovyx.gpars.actor.Actor} under specified url was published within this context
+     * Checks if {@link Actor} under specified url was published within this context
      * @param actorUrl the actor url
      * @return true if url matches some actor within this context
      */

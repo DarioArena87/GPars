@@ -16,15 +16,10 @@
 
 package groovyx.gpars.remote.netty;
 
-import groovyx.gpars.remote.LocalHost;
 import groovyx.gpars.remote.RemoteConnection;
 import groovyx.gpars.serial.SerialMsg;
 
-import static io.netty.channel.ChannelHandler.Sharable;
-
 import io.netty.channel.*;
-
-import java.util.List;
 
 /**
  * @author Alex Tkachman, Rafal Slawik

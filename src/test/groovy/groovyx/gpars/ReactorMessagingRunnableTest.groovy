@@ -16,6 +16,7 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.Dataflows
 
 class ReactorMessagingRunnableTest extends GroovyTestCase {

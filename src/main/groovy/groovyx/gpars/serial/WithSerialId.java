@@ -32,7 +32,7 @@ import java.io.Serializable;
  *   <li>for deserialization handle's readResolve method creates remote object (proxy)</li>
  * </ul>
  * <p>
- * See {@link java.io.Serializable} for detailed description how methods writeReplace &amp; readResolve works.
+ * See {@link Serializable} for detailed description how methods writeReplace &amp; readResolve works.
  * </p>
  * <p>
  * It is very important to know that (de)serialization never happens by itself but

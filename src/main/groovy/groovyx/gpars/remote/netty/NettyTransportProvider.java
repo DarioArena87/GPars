@@ -30,7 +30,7 @@ public class NettyTransportProvider {
      * @param host
      * @param port
      * @param localHost the serialization context for connection
-     * @return new instance of {@link groovyx.gpars.remote.netty.NettyServer}
+     * @return new instance of {@link NettyServer}
      */
     public static NettyServer createServer(String host, int port, LocalHost localHost) {
         return new NettyServer(localHost, host, port, connection -> connection.write(new HostIdMsg(localHost.getId())));

@@ -16,6 +16,8 @@
 
 package groovyx.gpars.actor.nonBlocking
 
+import groovy.test.GroovyTestCase
+
 import static groovyx.gpars.actor.Actors.actor
 
 /**

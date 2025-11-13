@@ -16,21 +16,15 @@
 
 package groovyx.gpars.remote.netty;
 
-import groovyx.gpars.remote.BroadcastDiscovery;
 import groovyx.gpars.remote.LocalHost;
-import groovyx.gpars.remote.netty.ConnectListener;
-import groovyx.gpars.remote.netty.NettyChannelInitializer;
 import io.netty.bootstrap.Bootstrap;
 import io.netty.channel.*;
 import io.netty.channel.nio.NioEventLoopGroup;
 import io.netty.channel.socket.nio.NioSocketChannel;
 
-import java.util.ArrayList;
-import java.util.List;
-
 /**
  * Represents client that connects to server
- * @see groovyx.gpars.remote.netty.NettyServer
+ * @see NettyServer
  *
  * @author Rafal Slawik
  */

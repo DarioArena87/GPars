@@ -17,6 +17,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CyclicBarrier
 

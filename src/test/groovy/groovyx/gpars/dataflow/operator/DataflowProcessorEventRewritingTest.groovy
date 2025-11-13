@@ -16,6 +16,7 @@
 
 package groovyx.gpars.dataflow.operator
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowQueue
 import groovyx.gpars.dataflow.DataflowReadChannel
 import groovyx.gpars.dataflow.DataflowWriteChannel

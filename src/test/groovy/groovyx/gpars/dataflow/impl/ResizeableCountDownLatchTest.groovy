@@ -16,6 +16,8 @@
 
 package groovyx.gpars.dataflow.impl
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.TimeUnit
 
 public class ResizeableCountDownLatchTest extends GroovyTestCase {

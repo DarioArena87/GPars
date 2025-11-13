@@ -16,9 +16,7 @@
 
 package groovyx.gpars.remote;
 
-import groovyx.gpars.remote.message.HostIdMsg;
 import groovyx.gpars.serial.SerialMsg;
-import io.netty.channel.Channel;
 
 /**
  * Represents connection to remote host

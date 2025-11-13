@@ -16,6 +16,7 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowQueue
 import groovyx.gpars.dataflow.Promise
 import groovyx.gpars.scheduler.FJPool

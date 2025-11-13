@@ -16,6 +16,8 @@
 
 package groovyx.gpars
 
+import groovy.test.GroovyTestCase
+
 /**
  * @author Vaclav Pech
  * Date: Oct 23, 2008

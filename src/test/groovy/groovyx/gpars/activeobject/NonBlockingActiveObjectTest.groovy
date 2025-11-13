@@ -16,6 +16,7 @@
 
 package groovyx.gpars.activeobject
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowVariable
 
 public class NonBlockingActiveObjectTest extends GroovyTestCase {

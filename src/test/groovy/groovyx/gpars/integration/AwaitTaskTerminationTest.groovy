@@ -16,6 +16,7 @@
 
 package groovyx.gpars.integration
 
+import groovy.test.GroovyTestCase
 import groovyx.gpars.dataflow.DataflowVariable
 import groovyx.gpars.group.DefaultPGroup
 import java.util.concurrent.atomic.AtomicInteger

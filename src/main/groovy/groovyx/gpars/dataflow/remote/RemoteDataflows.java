@@ -75,7 +75,7 @@ public final class RemoteDataflows extends LocalHost {
     }
 
     /**
-     * Publishes {@link groovyx.gpars.dataflow.DataflowVariable} under given name.
+     * Publishes {@link DataflowVariable} under given name.
      * It overrides previously published variable if the same name is given.
      * @param variable the variable to be published
      * @param name the name under which variable is published
@@ -85,18 +85,18 @@ public final class RemoteDataflows extends LocalHost {
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.dataflow.DataflowVariable} published under specified name on remote host.
+     * Retrieves {@link DataflowVariable} published under specified name on remote host.
      * @param host the address of remote host
      * @param port the the port of remote host
      * @param name the name under which variable was published
-     * @return promise of {@link groovyx.gpars.dataflow.DataflowVariable}
+     * @return promise of {@link DataflowVariable}
      */
     public Promise<DataflowVariable> getVariable(String host, int port, String name) {
         return getPromise(remoteVariables, name, host, port, new RemoteDataflowVariableRequestMsg(this.getId(), name));
     }
 
     /**
-     * Publishes {@link groovyx.gpars.dataflow.DataflowBroadcast} under given name.
+     * Publishes {@link DataflowBroadcast} under given name.
      * It overrides previously published broadcast if the same name is given.
      * @param broadcastStream the stream to be published
      * @param name the name under which stream is published
@@ -106,12 +106,12 @@ public final class RemoteDataflows extends LocalHost {
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.dataflow.DataflowReadChannel} corresponding to
-     * {@link groovyx.gpars.dataflow.DataflowBroadcast} published under given name on remote host.
+     * Retrieves {@link DataflowReadChannel} corresponding to
+     * {@link DataflowBroadcast} published under given name on remote host.
      * @param host the address of remote host
      * @param port the port of remote host
      * @param name the name under which broadcast is published
-     * @return promise of {@link groovyx.gpars.dataflow.DataflowReadChannel}
+     * @return promise of {@link DataflowReadChannel}
      */
     public Promise<DataflowReadChannel> getReadChannel(String host, int port, String name) {
         DataflowVariable<RemoteDataflowBroadcast> broadcastPromise = getPromise(remoteBroadcasts, name, host, port, new RemoteDataflowBroadcastRequestMsg(this.getId(), name));
@@ -127,7 +127,7 @@ public final class RemoteDataflows extends LocalHost {
     }
 
     /**
-     * Publishes {@link groovyx.gpars.dataflow.DataflowQueue} under given name.
+     * Publishes {@link DataflowQueue} under given name.
      * It overrides previously published queue if the same name is given.
      * @param queue the queue to be published
      * @param name the name under which queue is published
@@ -137,11 +137,11 @@ public final class RemoteDataflows extends LocalHost {
     }
 
     /**
-     * Retrieves {@link groovyx.gpars.dataflow.DataflowQueue} published under specified name on remote host.
+     * Retrieves {@link DataflowQueue} published under specified name on remote host.
      * @param host the address of remote host
      * @param port the port of remote host
      * @param name the name under which queue was published
-     * @return promise of {@link groovyx.gpars.dataflow.remote.RemoteDataflowQueue}
+     * @return promise of {@link RemoteDataflowQueue}
      */
     public Promise<RemoteDataflowQueue<?>> getDataflowQueue(String host, int port, String name) {
         return getPromise(remoteQueues, name, host, port, new RemoteDataflowQueueRequestMsg(this.getId(), name));

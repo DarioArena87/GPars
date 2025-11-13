@@ -26,7 +26,7 @@ import io.netty.channel.socket.nio.NioDatagramChannel;
 import java.net.InetSocketAddress;
 
 /**
- * Represents a server that waits for {@link groovyx.gpars.remote.netty.discovery.DiscoveryRequest}s.
+ * Represents a server that waits for {@link DiscoveryRequest}s.
  */
 public class DiscoveryServer {
     public static final int DEFAULT_BROADCAST_PORT = 11553;

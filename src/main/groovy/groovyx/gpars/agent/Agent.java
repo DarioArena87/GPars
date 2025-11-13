@@ -19,7 +19,6 @@ package groovyx.gpars.agent;
 import groovy.lang.Closure;
 import groovyx.gpars.actor.Actors;
 import groovyx.gpars.agent.remote.RemoteAgent;
-import groovyx.gpars.serial.RemoteSerialized;
 import org.codehaus.groovy.runtime.NullObject;
 
 /**

@@ -16,6 +16,8 @@
 
 package groovyx.gpars.dataflow
 
+import groovy.test.GroovyTestCase
+
 import java.util.concurrent.CyclicBarrier
 
 public class DataflowChannelLengthTest extends GroovyTestCase {

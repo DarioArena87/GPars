@@ -71,7 +71,7 @@ import java.util.stream.Collectors;
  * @author Russel Winder
  * @author Szymon Stepniak
  *
- * @see groovyx.gpars.GParsPool
+ * @see GParsPool
  */
 public class GParsPoolUtil {
 

@@ -83,7 +83,7 @@ public class RemoteActor extends Actor implements RemoteSerialized {
         if (!(message instanceof ActorMessage)) {
             message = new ActorMessage(message, Actor.threadBoundActor());
         }
-        remoteHost.write(new MessageStream.SendTo(this, (ActorMessage) message));
+        remoteHost.write(new SendTo(this, (ActorMessage) message));
         return this;
     }
 
